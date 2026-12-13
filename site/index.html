@@ -7,11 +7,11 @@
 <title>I checked India's new criminal code in a proof checker, and it found nine drafting errors | Pragyaan Gaur</title>
 <meta name="description" content="The whole Bharatiya Nyaya Sanhita, 2023 in the Lean 4 proof checker. 2,278 statements decided by the kernel, and nine drafting errors, two of which change what the law says as written.">
 <meta name="author" content="Pragyaan Gaur">
-<link rel="canonical" href="https://pragyaangaur.dev/BNS-Lean-Check/">
+<link rel="canonical" href="https://pragyaangaur.dev/bns-lean-check/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="I checked India's new criminal code in a proof checker, and it found nine drafting errors">
 <meta property="og:description" content="The whole Bharatiya Nyaya Sanhita in Lean 4. 2,278 kernel-decided statements and nine drafting errors.">
-<meta property="og:url" content="https://pragyaangaur.dev/BNS-Lean-Check/">
+<meta property="og:url" content="https://pragyaangaur.dev/bns-lean-check/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="https://pragyaangaur.dev/favicon.png">
 <style>
@@ -63,7 +63,7 @@ footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule); c
 <body>
 <main>
 <h1>I checked India's new criminal code in a proof checker, and it found nine drafting errors</h1>
-<p><em>December 2026. The full report is at <a href="https://doi.org/10.5281/zenodo.24983275">doi.org/10.5281/zenodo.24983275</a> and the code is at <a href="https://github.com/pragyaangaur/BNS-Lean-Check">github.com/pragyaangaur/BNS-Lean-Check</a>.</em></p>
+<p><em>December 2026. The full report is at <a href="https://doi.org/10.5281/zenodo.24983275">doi.org/10.5281/zenodo.24983275</a> and the code is at <a href="https://github.com/pragyaangaur/bns-lean-check">github.com/pragyaangaur/bns-lean-check</a>.</em></p>
 
 <p>The Bharatiya Nyaya Sanhita, 2023 replaced the Indian Penal Code on 1 July 2024. Most of its 358 sections are old IPC sections under new numbers. Renumbering on that scale is risky, because a section that cites another by number has to be updated every time the cited section moves. Each section can be correct on its own while the link between two of them is wrong, and that kind of error is very hard to see by reading.</p>
 
@@ -118,7 +118,7 @@ theorem ptr18 : (rules.any (fun r =&gt; r.section_ == "309" &amp;&amp; r.path.ta
 <p>The text in the model agrees with the Gazette of India on 99.54 per cent of words in order, and with India Code on 99.94 per cent. The rest is page layout, and every differing span was read by hand. Every cross-reference was also read next to its target, and every quotation in the report is checked against the Gazette by a script. No proof uses <code>sorry</code> or any axiom beyond Lean's standard three.</p>
 <p>Lean can tell that a reference points to a provision with no punishment. It cannot tell what a court will do about it. That judgement is mine and is written out in the report, and a court may well read errors 1 and 2 the way Parliament meant them. Nothing has been sent to the government yet.</p>
 
-<footer>Pragyaan Gaur. Report: <a href="https://doi.org/10.5281/zenodo.24983275">Drafting Defects in the Bharatiya Nyaya Sanhita, 2023</a> (Zenodo, CC BY 4.0). Code: <a href="https://github.com/pragyaangaur/BNS-Lean-Check">BNS-Lean-Check</a> (MIT).</footer>
+<footer>Pragyaan Gaur. Report: <a href="https://doi.org/10.5281/zenodo.24983275">Drafting Defects in the Bharatiya Nyaya Sanhita, 2023</a> (Zenodo, CC BY 4.0). Code: <a href="https://github.com/pragyaangaur/bns-lean-check">BNS-Lean-Check</a> (MIT).</footer>
 </main>
 
 <script>
