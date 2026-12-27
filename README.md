@@ -8,6 +8,8 @@ A formal model of the Bharatiya Nyaya Sanhita, 2023 (Act No. 45 of 2023), India'
 
 The Sanhita replaced the Indian Penal Code, 1860 on 1 July 2024. Most of its sections carry over provisions of the Code under new numbers, and renumbering on that scale makes it easy for a cross-reference to point to the wrong provision. This repository turns the whole Act into objects a computer can check: every section with the exact text of each provision, every cross-reference, every defined term and every punishment clause. The Lean kernel then decides statements about them, such as "every provision cited in this list states a punishment".
 
+**Retrospective analysis** · [Compare reference resolution with text checks and reciprocal choices](analyses/reference-grading/README.md)
+
 ## Results
 
 | Measure | Value |
