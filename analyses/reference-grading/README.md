@@ -46,3 +46,7 @@ Run `python3 robustness.py` to check generation caps and missing labels. Excludi
 To regenerate the seven additional sets of logits with the same cached checkpoint, run `python3 ablate.py --generate` in the offline environment described above. It overwrites `ablation.jsonl`.
 
 OpenAI Codex prepared this analysis with review and methodological input from Anthropic Claude Opus 5.6.
+
+## Literal single targets
+
+Run `python3 literal.py` here. Two exact forms name a section alone or a numbered subsection of a named section. Both numbers can be read directly. All 79 extracted addresses agree with the sole recorded target. At 14 tokens, disagreements among resolved predictions are 28/31 for spans, 5/7 with context and 13/13 for simplified inputs. These denominators exclude unresolved outputs. Repeated destinations matter too. The 156 references have 102 distinct first targets and the 119 singletons have 81.
