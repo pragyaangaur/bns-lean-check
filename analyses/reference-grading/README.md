@@ -50,3 +50,7 @@ OpenAI Codex prepared this analysis with review and methodological input from An
 ## Literal single targets
 
 Run `python3 literal.py` here. Two exact forms name a section alone or a numbered subsection of a named section. Both numbers can be read directly. All 79 extracted addresses agree with the sole recorded target. At 14 tokens, disagreements among resolved predictions are 28/31 for spans, 5/7 with context and 13/13 for simplified inputs. These denominators exclude unresolved outputs. Repeated destinations matter too. The 156 references have 102 distinct first targets and the 119 singletons have 81.
+
+## What survives the choice of span?
+
+Run `python3 boundaries.py` with NumPy and the saved outputs. Sixteen of 79 explicit forms begin immediately after a list ending in “) of ”. Omitting them leaves 20 disagreements among 23 resolved span responses on 63 items. In a separate test, dropping the marked words makes 18 reciprocal pairs identical except for the intended answer. An order-invariant deterministic choice can therefore solve at most 98 of 116. The margin rule gets 18/36 on those pairs and 75/80 elsewhere.
