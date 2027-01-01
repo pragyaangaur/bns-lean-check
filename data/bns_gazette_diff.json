@@ -1,7 +1,7 @@
 {
- "parsed_words": 60505,
+ "parsed_words": 60507,
  "gazette_words": 65753,
- "matched": 60228,
+ "matched": 60230,
  "spans": [
   {
    "op": "delete",

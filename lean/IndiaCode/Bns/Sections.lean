@@ -20,7 +20,8 @@ def s1 : Sec := ⟨"1", "Short title, commencement and application", "I",
 
 /-- Section 2. Definitions -/
 def s2 : Sec := ⟨"2", "Definitions", "I",
-  [⟨["1"], "sub", "(1) \"act\" denotes as well a series of acts as a single act;"⟩,
+  [⟨[], "text", "In this Sanhita, unless the context otherwise requires,-"⟩,
+    ⟨["1"], "sub", "(1) \"act\" denotes as well a series of acts as a single act;"⟩,
     ⟨["2"], "sub", "(2) \"animal\" means any living creature, other than a human being;"⟩,
     ⟨["3"], "sub", "(3) \"child\" means any person below the age of eighteen years;"⟩,
     ⟨["4"], "sub", "(4) \"counterfeit\". - A person is said to \"counterfeit\" who causes one thing to resemble another thing, intending by means of that resemblance to practise deception, or knowing it to be likely that deception will thereby be practised."⟩,
@@ -1014,8 +1015,7 @@ def s124 : Sec := ⟨"124", "Voluntarily causing grievous hurt by use of acid, e
 def s125 : Sec := ⟨"125", "Act endangering life or personal safety of others", "VI",
   [⟨[], "text", "Whoever does any act so rashly or negligently as to endanger human life or the personal safety of others, shall be punished with imprisonment of either description for a term which may extend to three months or with fine which may extend to two thousand five hundred rupees, or with both, but"⟩,
     ⟨["a"], "clause", "(a) where hurt is caused, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both;"⟩,
-    ⟨["b"], "clause", "(b) where grievous hurt is caused, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to ten thousand rupees, or with both."⟩,
-    ⟨["b"], "text", "Of wrongful restraint and wrongful confinement"⟩]⟩
+    ⟨["b"], "clause", "(b) where grievous hurt is caused, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to ten thousand rupees, or with both."⟩]⟩
 
 /-- Section 126. Wrongful restraint -/
 def s126 : Sec := ⟨"126", "Wrongful restraint", "VI",

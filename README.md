@@ -48,7 +48,7 @@ Findings 1 to 6 come from the machine checks, and findings 7 to 9 come from read
 
 ## How it works
 
-1. `scripts/parse_bns.py` parses the Act into sections, sub-sections, clauses, sub-clauses, provisos, Explanations, Exceptions and Illustrations, and finds every cross-reference. Three errors in the source HTML are corrected to the Gazette wording through `data/bns_patches.json`.
+1. `scripts/parse_bns.py` parses the Act into sections, sub-sections, clauses, sub-clauses, provisos, Explanations, Exceptions and Illustrations, and finds every cross-reference. Four errors in the source HTML are corrected to the Gazette wording through `data/bns_patches.json`.
 2. `scripts/extract_rules.py` turns each punishment clause into a rule: death, life, kind of imprisonment, minimum and maximum term, fine and its limits, and whether the clause borrows its punishment from another provision. Every period of time and sum of money in a clause must equal one of the recorded limits.
 3. `scripts/gen_lean.py`, `gen_rules.py`, `gen_structure.py` and `gen_defs.py` write the Lean model and one theorem per check. A check that fails is stated as false, so the kernel confirms the failures as well as the passes.
 4. `lake build` has the Lean kernel decide every theorem.

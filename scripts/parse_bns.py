@@ -149,6 +149,8 @@ def parse(path):
             continue
         if sec is None:
             continue  # long title and enacting formula
+        if re.fullmatch(r"Of [a-z][^.;:]*", text):
+            continue  # a sub-heading inside a chapter, such as the one after section 125
         for piece in split_runins(text):
             sec["blocks"].append(piece)
     patches = os.path.join(os.path.dirname(os.path.abspath(path)), "..", "data", "bns_patches.json")

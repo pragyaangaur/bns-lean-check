@@ -15,6 +15,7 @@ CHAPTER I: Preliminary
 [1.6] (sub) (6) Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.
 
 === Section 2. Definitions
+[2] (text) In this Sanhita, unless the context otherwise requires,-
 [2.1] (sub) (1) "act" denotes as well a series of acts as a single act;
 [2.2] (sub) (2) "animal" means any living creature, other than a human being;
 [2.3] (sub) (3) "child" means any person below the age of eighteen years;
