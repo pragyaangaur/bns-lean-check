@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from parse_bns import parse
+from parse_bns import find_refs, parse
 
 # The markup of the Indian Kanoon page, with made-up words.
 PAGE = """<div class="akn-akomaNtoso">
@@ -26,6 +26,14 @@ class ParseTest(unittest.TestCase):
             page.write_text(PAGE, encoding="utf-8")
             _, sections = parse(str(page))
         self.assertEqual([s["text"] for s in sections], ["Words of section 1.", "Words of section 2."])
+
+
+class FindRefsTest(unittest.TestCase):
+    def test_citation_ends_with_its_own_words(self):
+        # Section 209 was stored as "sub-section (4) of that section pro".
+        text = "under sub-section (4) of that section pronouncing him an offender"
+        refs = find_refs({"num": "209", "provisions": [{"path": [], "text": text}]})
+        self.assertEqual([r["raw"] for r in refs], ["sub-section (4) of that section"])
 
 
 if __name__ == "__main__":

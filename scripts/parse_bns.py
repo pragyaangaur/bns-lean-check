@@ -370,9 +370,10 @@ def find_refs(sec):
             # applies to every member of the chain.
             chain = re.match(r"(?:\s*(?:,|or|and)\s*(?:sub-sections?|clauses?|sub-clauses?)\s+\([^)]+\)(?:\s*,\s*\([^)]+\))*)*", t[m.end():])
             after = t[m.end() + chain.end():m.end() + chain.end() + 160]
-            if re.match(r"^\s*of\s+that\s+(?:section|sub-section)", after):
+            anaphora = re.match(r"^\s*of\s+that\s+(?:section|sub-section)\b", after)
+            if anaphora:
                 refs.append({"from": [sec["num"]] + prov["path"], "prov": pi, "kind": "anaphoric",
-                             "raw": t[m.start():m.end() + chain.end() + 20].strip(), "targets": []})
+                             "raw": t[m.start():m.end() + chain.end() + anaphora.end()].strip(), "targets": []})
                 continue
             ext = EXTERNAL_AFTER.match(after)
             if ext and not SAME_ACT_AFTER.match(after):
