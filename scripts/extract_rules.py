@@ -55,7 +55,28 @@ def months(n, unit):
 
 
 TERM = re.compile(r"(" + NUMWORD + r")\s*(years?|months?|days?|hours?)", re.I)
-CLAUSE = re.compile(r"(shall\s+(?:also\s+)?be\s+(?:punished|punishable)|be punished|be liable to a penalty)(.*?)(?=(?:;\s*and\s+(?:shall\s+)?be punished)|(?:\s+and\s+in\s+case\s+of\s+(?:a\s+)?second)|(?:\.\s|\.$)|$)", re.I | re.S)
+# Words that open a punishment. "shall be punished,-" only introduces the clauses below it.
+VERB = (r"(?:shall\s+(?:also\s+)?be\s+(?:punished|punishable)|be\s+punished)(?!\s*,?\s*-)"
+        r"|be\s+liable\s+to\s+a\s+penalty"
+        r"|shall\s+be\s+(?:liable|subject)\b[^,;]*?\bto\s+imprisonment"
+        r"|the\s+(?:term\s+of\s+the\s+)?imprisonment\s+may\b")
+# A later punishment can leave out the verb: "; and if rioting be not committed, with imprisonment".
+TERM_ONLY = r"with\s+(?:simple\s+|rigorous\s+)?imprisonment\b"
+OPENING = rf"(?:{VERB}|(?<=, ){TERM_ONLY}|(?<=; or ){TERM_ONLY})"
+# A punishment ends where the next one begins, together with the condition of the next one.
+NEXT = (rf"[;,]\s*(?:and|or),?\s+(?:(?:if|where|whoever|in\s+the\s+event)\b[^;.]*?)?{OPENING}"
+        r"|\s+and\s+in\s+case\s+of\s+(?:a\s+)?second")
+CLAUSE = re.compile(rf"{OPENING}.*?(?={NEXT}|\.\s|\.$|$)", re.I | re.S)
+# A lettered clause under "shall be punished,-" can hold the term alone, then ", if" and its condition.
+LISTED = re.compile(rf"{TERM_ONLY}.*?(?=,\s+if\b|;|\.\s|\.$|$)", re.I | re.S)
+
+
+def punishments(text, listed):
+    """The words of each punishment in the text. `listed` is true below the words "be punished"."""
+    found = [m.group().strip() for m in CLAUSE.finditer(text)]
+    if not found and listed and (m := LISTED.search(text)):
+        found = [m.group()]
+    return found
 
 
 FLOOR = re.compile(r"the imprisonment with which such offender shall be punished shall not be less than", re.I)
@@ -93,7 +114,7 @@ def parse_clause(c):
     if pm:
         r["fine"], r["fine_max"], r["relative"] = "mandatory", words_to_int(pm.group(1)), False
     if "fine" in low:
-        if re.search(r"(shall\s+also\s+be\s+liable\s+to\s+fine|and\s+(?:with|shall\s+also\s+be\s+liable\s+to)\s+fine|and\s+fine)", low):
+        if re.search(r"(shall\s+also\s+be\s+liable\s+to\s+fine|and\s+(?:also\s+)?(?:with|shall\s+also\s+be\s+liable\s+to)\s+fine|and\s+fine)", low):
             r["fine"] = "mandatory"
         else:
             r["fine"] = "optional"
@@ -125,12 +146,17 @@ def main():
     d = json.load(open(sys.argv[1]))
     rules = []
     for s in d["sections"]:
+        listed = False
         for p in s["provisions"]:
             if p["kind"] == "illustration" or (p["path"] and p["path"][0] == "illustration"):
                 continue
-            for m in CLAUSE.finditer(p["text"]):
-                text = (m.group(1) + m.group(2)).strip()
+            found = punishments(p["text"], listed)
+            listed = listed or "be punished" in p["text"]
+            for text in found:
                 r = parse_clause(text)
+                if re.match(r"the\s+(?:term\s+of\s+the\s+)?imprisonment\s+may", text, re.I):
+                    # "the imprisonment may be extended to ten years" changes only the term.
+                    r.update({k: rules[-1][k] for k in ("kind", "fine", "fine_min", "fine_max")})
                 if FLOOR.search(p["text"]):
                     # Sections 311 and 312 set a floor on the punishment of another offence.
                     r["relative"] = True

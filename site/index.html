@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>I checked India's new criminal code in a proof checker, and it found nine drafting errors | Pragyaan Gaur</title>
-<meta name="description" content="The whole Bharatiya Nyaya Sanhita, 2023 in the Lean 4 proof checker. 2,278 statements decided by the kernel, and nine drafting errors, two of which change what the law says as written.">
+<meta name="description" content="The whole Bharatiya Nyaya Sanhita, 2023 in the Lean 4 proof checker. 2,414 statements decided by the kernel, and nine drafting errors, two of which change what the law says as written.">
 <meta name="author" content="Pragyaan Gaur">
 <link rel="canonical" href="https://pragyaangaur.dev/bns-lean-check/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="I checked India's new criminal code in a proof checker, and it found nine drafting errors">
-<meta property="og:description" content="The whole Bharatiya Nyaya Sanhita in Lean 4. 2,278 kernel-decided statements and nine drafting errors.">
+<meta property="og:description" content="The whole Bharatiya Nyaya Sanhita in Lean 4. 2,414 kernel-decided statements and nine drafting errors.">
 <meta property="og:url" content="https://pragyaangaur.dev/bns-lean-check/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="https://pragyaangaur.dev/favicon.png">
@@ -67,12 +67,12 @@ footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule); c
 
 <p>The Bharatiya Nyaya Sanhita, 2023 replaced the Indian Penal Code on 1 July 2024. Most of its 358 sections are old IPC sections under new numbers. Renumbering on that scale is risky, because a section that cites another by number has to be updated every time the cited section moves. Each section can be correct on its own while the link between two of them is wrong, and that kind of error is very hard to see by reading.</p>
 
-<p>So I turned the whole Act into something a computer can check. Every provision, cross-reference, defined term and punishment went into Lean 4, a language for checking mathematical proofs. The Lean kernel then decided 2,278 statements about the Act, such as "every provision cited in this list states a punishment".</p>
+<p>So I turned the whole Act into something a computer can check. Every provision, cross-reference, defined term and punishment went into Lean 4, a language for checking mathematical proofs. The Lean kernel then decided 2,414 statements about the Act, such as "every provision cited in this list states a punishment".</p>
 
 <div class="stats">
 <div class="stat"><b>358</b><span>sections</span></div>
 <div class="stat"><b>1,421</b><span>provisions, exact text</span></div>
-<div class="stat"><b>2,278</b><span>kernel-decided theorems</span></div>
+<div class="stat"><b>2,414</b><span>kernel-decided theorems</span></div>
 <div class="stat"><b>9</b><span>drafting errors</span></div>
 </div>
 
@@ -93,7 +93,7 @@ footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule); c
 <div class="verdict" id="verdict"></div>
 </div>
 
-<p>The Lean statement behind the first error is short. It searches all 433 punishment rules in the Act and checks that none of them sits in section 309(2):</p>
+<p>The Lean statement behind the first error is short. It searches all 467 punishment rules in the Act and checks that none of them sits in section 309(2):</p>
 <pre><code>/-- s.212.explanation1 takes its punishment from s.309.2. No rule exists there. -/
 theorem ptr18 : (rules.any (fun r =&gt; r.section_ == "309" &amp;&amp; r.path.take 1 == ["2"])) = false := by decide</code></pre>
 

@@ -16,13 +16,13 @@ The Sanhita replaced the Indian Penal Code, 1860 on 1 July 2024. Most of its sec
 | --- | --- |
 | Sections | 358 |
 | Provisions, with exact text | 1,421 |
-| Punishment clauses as structured rules | 433 |
+| Punishment clauses as structured rules | 467 |
 | Defined terms in the definitions graph | 94 |
-| Statements decided by the Lean kernel | 2,278 |
+| Statements decided by the Lean kernel | 2,414 |
 | Agreement with the Gazette of India text | 99.54 per cent of words in order, the rest page layout |
 | Agreement with the India Code text | 99.94 per cent of words in order, the rest page layout |
 
-No proof uses `sorry`, `native_decide` or any axiom beyond Lean's three standard ones (`propext`, `Quot.sound`, `Classical.choice`). `scripts/check_axioms.py` confirms this for every theorem on every run. Of the 2,278 theorems, 1,237 use no axiom at all.
+No proof uses `sorry`, `native_decide` or any axiom beyond Lean's three standard ones (`propext`, `Quot.sound`, `Classical.choice`). `scripts/check_axioms.py` confirms this for every theorem on every run. Of the 2,414 theorems, 1,305 use no axiom at all.
 
 Every cross-reference resolves, every aggravated offence allows at least the punishment of its base offence, and all numbering runs in sequence. The checks and a full reading of the text found nine drafting defects. Each was confirmed against the Gazette and compared with the provision of the Indian Penal Code it replaced.
 
@@ -63,9 +63,9 @@ The checks are these.
 | Borrowed punishments | A provision that takes or adds to the punishment of another points to one that states a punishment. | 35 |
 | Aggravation by reference | A provision that builds on another offence allows at least the base punishment. | 10 |
 | Aggravation by wording | For 61 pairs such as murder and culpable homicide, the heavier form allows at least the base punishment. | 61 |
-| Terms | A stated minimum does not exceed the maximum, and a term with a minimum has an upper limit. | 866 |
-| Fines | A minimum fine does not exceed the maximum fine. | 433 |
-| Binding minimum | A minimum term is not undercut by an alternative of fine alone. | 433 |
+| Terms | A stated minimum does not exceed the maximum, and a term with a minimum has an upper limit. | 934 |
+| Fines | A minimum fine does not exceed the maximum fine. | 467 |
+| Binding minimum | A minimum term is not undercut by an alternative of fine alone. | 467 |
 | Grades | The rules that fit none of the grades in sections 249 and 259. | 1 |
 | Definitions | The graph of which defined term uses which has exactly the cycles listed. | 2 |
 | Numbering | Labels run in sequence, and the sections run from 1 to 358. | 177 |
@@ -84,7 +84,7 @@ theorem ptr35 : (rules.any (fun r => r.section_ == "351" && r.path.take 1 == ["1
 | `lean/IndiaCode/Basic.lean` | Definitions of sections, provisions, rules and the checks. |
 | `lean/IndiaCode/Bns/Sections.lean` | One constant per section, with the exact text of every provision. |
 | `lean/IndiaCode/Bns/Refs.lean` | One theorem per cross-reference target. |
-| `lean/IndiaCode/Bns/Rules.lean` | The 433 punishment rules, each next to its text. |
+| `lean/IndiaCode/Bns/Rules.lean` | The 467 punishment rules, each next to its text. |
 | `lean/IndiaCode/Bns/Checks.lean` | The checks on rules, borrowed punishments, aggravation and grades. |
 | `lean/IndiaCode/Bns/Structure.lean` | The numbering checks. |
 | `lean/IndiaCode/Bns/Definitions.lean` | The definitions graph and its cycles. |
@@ -105,11 +105,11 @@ The source documents are not kept in the repository. Save them under `sources/` 
 | `GazetteBNS2023.pdf` | Gazette of India, Extraordinary, Part II, Section 1, No. 53, 25 December 2023, from https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/GazetteBNS2023.pdf | `67c92f7869420685e6cdc29b1bdde19fff91312b10241b3ed3e1163c5399600b` |
 | `BNS_indiacode_2025-10-06.pdf` | India Code, the Sanhita as on 6 October 2025 | `d4449e9995b21fd52627811d08f9d21feda6a3678b7e5355b651242d152167f5` |
 
-Then run `./run_pilot.sh`. It needs Python 3, `pdftotext` from poppler, and Lean 4 v4.35.0 through elan. It does not need Mathlib. The Indian Kanoon page is required, and the two official copies are used for the text comparison when they are present.
+Then run `./run_pilot.sh`. It needs Python 3, `pdftotext` from poppler, and Lean 4 v4.35.0 through elan. It does not need Mathlib. The Python tests alone run with `python3 -I -m unittest discover -s tests`. The Indian Kanoon page is required, and the two official copies are used for the text comparison when they are present.
 
 ## Limitations
 
-The structure is parsed automatically and the rules are extracted by script. The text is verified against two official copies, and every provision behind a finding was checked by hand, but a parsing error elsewhere could hide a defect. Thirty-nine punishment clauses state their punishment by reference to another, such as "one-fourth part of the longest term", and are kept as text. The lists of word-related aggravation pairs and of defined terms outside section 2 were made by reading the Act and may be incomplete. The checks test relations between provisions. They say nothing about policy or constitutional validity, and nothing here is legal advice.
+The structure is parsed automatically and the rules are extracted by script. The text is verified against two official copies, and every provision behind a finding was checked by hand, but a parsing error elsewhere could hide a defect. Thirty-eight punishment clauses state their punishment by reference to another, such as "one-fourth part of the longest term", and are kept as text. The lists of word-related aggravation pairs and of defined terms outside section 2 were made by reading the Act and may be incomplete. The checks test relations between provisions. They say nothing about policy or constitutional validity, and nothing here is legal advice.
 
 ## Licence
 

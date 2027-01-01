@@ -1366,7 +1366,7 @@ theorem r339_termHasMax : r339.termHasMax = true := by decide
 theorem r339_minimumBinds : r339.minimumBinds = true := by decide
 theorem r340_minLeMax : r340.minLeMax = true := by decide
 theorem r340_fineBounds : r340.fineBounds = true := by decide
-theorem r340_termHasMax : r340.termHasMax = false := by decide
+theorem r340_termHasMax : r340.termHasMax = true := by decide
 theorem r340_minimumBinds : r340.minimumBinds = true := by decide
 theorem r341_minLeMax : r341.minLeMax = true := by decide
 theorem r341_fineBounds : r341.fineBounds = true := by decide
@@ -1451,7 +1451,7 @@ theorem r360_minimumBinds : r360.minimumBinds = true := by decide
 theorem r361_minLeMax : r361.minLeMax = true := by decide
 theorem r361_fineBounds : r361.fineBounds = true := by decide
 theorem r361_termHasMax : r361.termHasMax = true := by decide
-theorem r361_minimumBinds : r361.minimumBinds = false := by decide
+theorem r361_minimumBinds : r361.minimumBinds = true := by decide
 theorem r362_minLeMax : r362.minLeMax = true := by decide
 theorem r362_fineBounds : r362.fineBounds = true := by decide
 theorem r362_termHasMax : r362.termHasMax = true := by decide
@@ -1482,7 +1482,7 @@ theorem r368_termHasMax : r368.termHasMax = true := by decide
 theorem r368_minimumBinds : r368.minimumBinds = true := by decide
 theorem r369_minLeMax : r369.minLeMax = true := by decide
 theorem r369_fineBounds : r369.fineBounds = true := by decide
-theorem r369_termHasMax : r369.termHasMax = true := by decide
+theorem r369_termHasMax : r369.termHasMax = false := by decide
 theorem r369_minimumBinds : r369.minimumBinds = true := by decide
 theorem r370_minLeMax : r370.minLeMax = true := by decide
 theorem r370_fineBounds : r370.fineBounds = true := by decide
@@ -1571,7 +1571,7 @@ theorem r390_minimumBinds : r390.minimumBinds = true := by decide
 theorem r391_minLeMax : r391.minLeMax = true := by decide
 theorem r391_fineBounds : r391.fineBounds = true := by decide
 theorem r391_termHasMax : r391.termHasMax = true := by decide
-theorem r391_minimumBinds : r391.minimumBinds = true := by decide
+theorem r391_minimumBinds : r391.minimumBinds = false := by decide
 theorem r392_minLeMax : r392.minLeMax = true := by decide
 theorem r392_fineBounds : r392.fineBounds = true := by decide
 theorem r392_termHasMax : r392.termHasMax = true := by decide
@@ -1736,148 +1736,284 @@ theorem r432_minLeMax : r432.minLeMax = true := by decide
 theorem r432_fineBounds : r432.fineBounds = true := by decide
 theorem r432_termHasMax : r432.termHasMax = true := by decide
 theorem r432_minimumBinds : r432.minimumBinds = true := by decide
+theorem r433_minLeMax : r433.minLeMax = true := by decide
+theorem r433_fineBounds : r433.fineBounds = true := by decide
+theorem r433_termHasMax : r433.termHasMax = true := by decide
+theorem r433_minimumBinds : r433.minimumBinds = true := by decide
+theorem r434_minLeMax : r434.minLeMax = true := by decide
+theorem r434_fineBounds : r434.fineBounds = true := by decide
+theorem r434_termHasMax : r434.termHasMax = true := by decide
+theorem r434_minimumBinds : r434.minimumBinds = true := by decide
+theorem r435_minLeMax : r435.minLeMax = true := by decide
+theorem r435_fineBounds : r435.fineBounds = true := by decide
+theorem r435_termHasMax : r435.termHasMax = true := by decide
+theorem r435_minimumBinds : r435.minimumBinds = true := by decide
+theorem r436_minLeMax : r436.minLeMax = true := by decide
+theorem r436_fineBounds : r436.fineBounds = true := by decide
+theorem r436_termHasMax : r436.termHasMax = true := by decide
+theorem r436_minimumBinds : r436.minimumBinds = true := by decide
+theorem r437_minLeMax : r437.minLeMax = true := by decide
+theorem r437_fineBounds : r437.fineBounds = true := by decide
+theorem r437_termHasMax : r437.termHasMax = true := by decide
+theorem r437_minimumBinds : r437.minimumBinds = true := by decide
+theorem r438_minLeMax : r438.minLeMax = true := by decide
+theorem r438_fineBounds : r438.fineBounds = true := by decide
+theorem r438_termHasMax : r438.termHasMax = true := by decide
+theorem r438_minimumBinds : r438.minimumBinds = true := by decide
+theorem r439_minLeMax : r439.minLeMax = true := by decide
+theorem r439_fineBounds : r439.fineBounds = true := by decide
+theorem r439_termHasMax : r439.termHasMax = true := by decide
+theorem r439_minimumBinds : r439.minimumBinds = true := by decide
+theorem r440_minLeMax : r440.minLeMax = true := by decide
+theorem r440_fineBounds : r440.fineBounds = true := by decide
+theorem r440_termHasMax : r440.termHasMax = true := by decide
+theorem r440_minimumBinds : r440.minimumBinds = true := by decide
+theorem r441_minLeMax : r441.minLeMax = true := by decide
+theorem r441_fineBounds : r441.fineBounds = true := by decide
+theorem r441_termHasMax : r441.termHasMax = true := by decide
+theorem r441_minimumBinds : r441.minimumBinds = true := by decide
+theorem r442_minLeMax : r442.minLeMax = true := by decide
+theorem r442_fineBounds : r442.fineBounds = true := by decide
+theorem r442_termHasMax : r442.termHasMax = true := by decide
+theorem r442_minimumBinds : r442.minimumBinds = true := by decide
+theorem r443_minLeMax : r443.minLeMax = true := by decide
+theorem r443_fineBounds : r443.fineBounds = true := by decide
+theorem r443_termHasMax : r443.termHasMax = true := by decide
+theorem r443_minimumBinds : r443.minimumBinds = true := by decide
+theorem r444_minLeMax : r444.minLeMax = true := by decide
+theorem r444_fineBounds : r444.fineBounds = true := by decide
+theorem r444_termHasMax : r444.termHasMax = true := by decide
+theorem r444_minimumBinds : r444.minimumBinds = true := by decide
+theorem r445_minLeMax : r445.minLeMax = true := by decide
+theorem r445_fineBounds : r445.fineBounds = true := by decide
+theorem r445_termHasMax : r445.termHasMax = true := by decide
+theorem r445_minimumBinds : r445.minimumBinds = true := by decide
+theorem r446_minLeMax : r446.minLeMax = true := by decide
+theorem r446_fineBounds : r446.fineBounds = true := by decide
+theorem r446_termHasMax : r446.termHasMax = true := by decide
+theorem r446_minimumBinds : r446.minimumBinds = true := by decide
+theorem r447_minLeMax : r447.minLeMax = true := by decide
+theorem r447_fineBounds : r447.fineBounds = true := by decide
+theorem r447_termHasMax : r447.termHasMax = true := by decide
+theorem r447_minimumBinds : r447.minimumBinds = true := by decide
+theorem r448_minLeMax : r448.minLeMax = true := by decide
+theorem r448_fineBounds : r448.fineBounds = true := by decide
+theorem r448_termHasMax : r448.termHasMax = true := by decide
+theorem r448_minimumBinds : r448.minimumBinds = true := by decide
+theorem r449_minLeMax : r449.minLeMax = true := by decide
+theorem r449_fineBounds : r449.fineBounds = true := by decide
+theorem r449_termHasMax : r449.termHasMax = true := by decide
+theorem r449_minimumBinds : r449.minimumBinds = true := by decide
+theorem r450_minLeMax : r450.minLeMax = true := by decide
+theorem r450_fineBounds : r450.fineBounds = true := by decide
+theorem r450_termHasMax : r450.termHasMax = true := by decide
+theorem r450_minimumBinds : r450.minimumBinds = true := by decide
+theorem r451_minLeMax : r451.minLeMax = true := by decide
+theorem r451_fineBounds : r451.fineBounds = true := by decide
+theorem r451_termHasMax : r451.termHasMax = true := by decide
+theorem r451_minimumBinds : r451.minimumBinds = true := by decide
+theorem r452_minLeMax : r452.minLeMax = true := by decide
+theorem r452_fineBounds : r452.fineBounds = true := by decide
+theorem r452_termHasMax : r452.termHasMax = true := by decide
+theorem r452_minimumBinds : r452.minimumBinds = true := by decide
+theorem r453_minLeMax : r453.minLeMax = true := by decide
+theorem r453_fineBounds : r453.fineBounds = true := by decide
+theorem r453_termHasMax : r453.termHasMax = true := by decide
+theorem r453_minimumBinds : r453.minimumBinds = true := by decide
+theorem r454_minLeMax : r454.minLeMax = true := by decide
+theorem r454_fineBounds : r454.fineBounds = true := by decide
+theorem r454_termHasMax : r454.termHasMax = true := by decide
+theorem r454_minimumBinds : r454.minimumBinds = true := by decide
+theorem r455_minLeMax : r455.minLeMax = true := by decide
+theorem r455_fineBounds : r455.fineBounds = true := by decide
+theorem r455_termHasMax : r455.termHasMax = true := by decide
+theorem r455_minimumBinds : r455.minimumBinds = true := by decide
+theorem r456_minLeMax : r456.minLeMax = true := by decide
+theorem r456_fineBounds : r456.fineBounds = true := by decide
+theorem r456_termHasMax : r456.termHasMax = true := by decide
+theorem r456_minimumBinds : r456.minimumBinds = true := by decide
+theorem r457_minLeMax : r457.minLeMax = true := by decide
+theorem r457_fineBounds : r457.fineBounds = true := by decide
+theorem r457_termHasMax : r457.termHasMax = true := by decide
+theorem r457_minimumBinds : r457.minimumBinds = true := by decide
+theorem r458_minLeMax : r458.minLeMax = true := by decide
+theorem r458_fineBounds : r458.fineBounds = true := by decide
+theorem r458_termHasMax : r458.termHasMax = true := by decide
+theorem r458_minimumBinds : r458.minimumBinds = true := by decide
+theorem r459_minLeMax : r459.minLeMax = true := by decide
+theorem r459_fineBounds : r459.fineBounds = true := by decide
+theorem r459_termHasMax : r459.termHasMax = true := by decide
+theorem r459_minimumBinds : r459.minimumBinds = true := by decide
+theorem r460_minLeMax : r460.minLeMax = true := by decide
+theorem r460_fineBounds : r460.fineBounds = true := by decide
+theorem r460_termHasMax : r460.termHasMax = true := by decide
+theorem r460_minimumBinds : r460.minimumBinds = true := by decide
+theorem r461_minLeMax : r461.minLeMax = true := by decide
+theorem r461_fineBounds : r461.fineBounds = true := by decide
+theorem r461_termHasMax : r461.termHasMax = true := by decide
+theorem r461_minimumBinds : r461.minimumBinds = true := by decide
+theorem r462_minLeMax : r462.minLeMax = true := by decide
+theorem r462_fineBounds : r462.fineBounds = true := by decide
+theorem r462_termHasMax : r462.termHasMax = true := by decide
+theorem r462_minimumBinds : r462.minimumBinds = true := by decide
+theorem r463_minLeMax : r463.minLeMax = true := by decide
+theorem r463_fineBounds : r463.fineBounds = true := by decide
+theorem r463_termHasMax : r463.termHasMax = true := by decide
+theorem r463_minimumBinds : r463.minimumBinds = true := by decide
+theorem r464_minLeMax : r464.minLeMax = true := by decide
+theorem r464_fineBounds : r464.fineBounds = true := by decide
+theorem r464_termHasMax : r464.termHasMax = true := by decide
+theorem r464_minimumBinds : r464.minimumBinds = true := by decide
+theorem r465_minLeMax : r465.minLeMax = true := by decide
+theorem r465_fineBounds : r465.fineBounds = true := by decide
+theorem r465_termHasMax : r465.termHasMax = true := by decide
+theorem r465_minimumBinds : r465.minimumBinds = true := by decide
+theorem r466_minLeMax : r466.minLeMax = true := by decide
+theorem r466_fineBounds : r466.fineBounds = true := by decide
+theorem r466_termHasMax : r466.termHasMax = true := by decide
+theorem r466_minimumBinds : r466.minimumBinds = true := by decide
 /-- s.66 builds on s.64.1 -/
-theorem agg1 : decide (maxSeverity [r16] ≤ maxSeverity [r20]) = true := by decide
+theorem agg1 : decide (maxSeverity [r21] ≤ maxSeverity [r25]) = true := by decide
 /-- s.71 builds on s.64 -/
-theorem agg2 : decide (maxSeverity [r16, r17] ≤ maxSeverity [r26]) = true := by decide
+theorem agg2 : decide (maxSeverity [r21, r22] ≤ maxSeverity [r31]) = true := by decide
 /-- s.75.2 builds on s.75.1.i: the base provision states no punishment. -/
 theorem agg3_base_has_no_rule : ([] : List Rule).isEmpty = true := by decide
 /-- s.75.3 builds on s.75.1.iv: the base provision states no punishment. -/
 theorem agg4_base_has_no_rule : ([] : List Rule).isEmpty = true := by decide
 /-- s.82.2 builds on s.82.1 -/
-theorem agg5 : decide (maxSeverity [r39] ≤ maxSeverity [r40]) = true := by decide
+theorem agg5 : decide (maxSeverity [r45] ≤ maxSeverity [r46]) = true := by decide
 /-- s.89 builds on s.88 -/
-theorem agg6 : decide (maxSeverity [r45] ≤ maxSeverity [r46]) = true := by decide
+theorem agg6 : decide (maxSeverity [r52, r53] ≤ maxSeverity [r54]) = true := by decide
 /-- s.117.3 builds on s.117.1: the base provision states no punishment. -/
 theorem agg7_base_has_no_rule : ([] : List Rule).isEmpty = true := by decide
 /-- s.196.2 builds on s.196.1 -/
-theorem agg8 : decide (maxSeverity [r194] ≤ maxSeverity [r195]) = true := by decide
+theorem agg8 : decide (maxSeverity [r208] ≤ maxSeverity [r209]) = true := by decide
 /-- s.197.2 builds on s.197.1 -/
-theorem agg9 : decide (maxSeverity [r196] ≤ maxSeverity [r197]) = true := by decide
+theorem agg9 : decide (maxSeverity [r210] ≤ maxSeverity [r211]) = true := by decide
 /-- s.353.3 builds on s.353.2 -/
-theorem agg10 : decide (maxSeverity [r425] ≤ maxSeverity [r426]) = true := by decide
+theorem agg10 : decide (maxSeverity [r459] ≤ maxSeverity [r460]) = true := by decide
 /-- s.103(1) is at least as severe as s.105 (murder, culpable homicide not amounting to murder) -/
-theorem wording1 : decide (maxSeverity [r61] ≤ maxSeverity [r58]) = true := by decide
+theorem wording1 : decide (maxSeverity [r70, r71] ≤ maxSeverity [r67]) = true := by decide
 /-- s.65(1) is at least as severe as s.64(1) (rape of a woman under sixteen, rape) -/
-theorem wording2 : decide (maxSeverity [r16] ≤ maxSeverity [r18]) = true := by decide
+theorem wording2 : decide (maxSeverity [r21] ≤ maxSeverity [r23]) = true := by decide
 /-- s.65(2) is at least as severe as s.64(1) (rape of a woman under twelve, rape) -/
-theorem wording3 : decide (maxSeverity [r16] ≤ maxSeverity [r19]) = true := by decide
+theorem wording3 : decide (maxSeverity [r21] ≤ maxSeverity [r24]) = true := by decide
 /-- s.70(1) is at least as severe as s.64(1) (gang rape, rape) -/
-theorem wording4 : decide (maxSeverity [r16] ≤ maxSeverity [r24]) = true := by decide
+theorem wording4 : decide (maxSeverity [r21] ≤ maxSeverity [r29]) = true := by decide
 /-- s.117(2) is at least as severe as s.115(2) (grievous hurt, hurt) -/
-theorem wording5 : decide (maxSeverity [r84] ≤ maxSeverity [r85]) = true := by decide
+theorem wording5 : decide (maxSeverity [r97] ≤ maxSeverity [r98]) = true := by decide
 /-- s.118(1) is at least as severe as s.115(2) (hurt by dangerous weapons, hurt) -/
-theorem wording6 : decide (maxSeverity [r84] ≤ maxSeverity [r88]) = true := by decide
+theorem wording6 : decide (maxSeverity [r97] ≤ maxSeverity [r101]) = true := by decide
 /-- s.118(2) is at least as severe as s.117(2) (grievous hurt by dangerous weapons, grievous hurt) -/
-theorem wording7 : decide (maxSeverity [r85] ≤ maxSeverity [r89]) = true := by decide
+theorem wording7 : decide (maxSeverity [r98] ≤ maxSeverity [r102]) = true := by decide
 /-- s.119(1) is at least as severe as s.115(2) (hurt to extort property, hurt) -/
-theorem wording8 : decide (maxSeverity [r84] ≤ maxSeverity [r90]) = true := by decide
+theorem wording8 : decide (maxSeverity [r97] ≤ maxSeverity [r103]) = true := by decide
 /-- s.119(2) is at least as severe as s.117(2) (grievous hurt to extort property, grievous hurt) -/
-theorem wording9 : decide (maxSeverity [r85] ≤ maxSeverity [r91]) = true := by decide
+theorem wording9 : decide (maxSeverity [r98] ≤ maxSeverity [r104]) = true := by decide
 /-- s.120(1) is at least as severe as s.115(2) (hurt to extort confession, hurt) -/
-theorem wording10 : decide (maxSeverity [r84] ≤ maxSeverity [r92]) = true := by decide
+theorem wording10 : decide (maxSeverity [r97] ≤ maxSeverity [r105]) = true := by decide
 /-- s.120(2) is at least as severe as s.117(2) (grievous hurt to extort confession, grievous hurt) -/
-theorem wording11 : decide (maxSeverity [r85] ≤ maxSeverity [r93]) = true := by decide
+theorem wording11 : decide (maxSeverity [r98] ≤ maxSeverity [r106]) = true := by decide
 /-- s.121(1) is at least as severe as s.115(2) (hurt to deter a public servant, hurt) -/
-theorem wording12 : decide (maxSeverity [r84] ≤ maxSeverity [r94]) = true := by decide
+theorem wording12 : decide (maxSeverity [r97] ≤ maxSeverity [r107]) = true := by decide
 /-- s.121(2) is at least as severe as s.117(2) (grievous hurt to deter a public servant, grievous hurt) -/
-theorem wording13 : decide (maxSeverity [r85] ≤ maxSeverity [r95]) = true := by decide
+theorem wording13 : decide (maxSeverity [r98] ≤ maxSeverity [r108]) = true := by decide
 /-- s.115(2) is at least as severe as s.122(1) (hurt, hurt on grave and sudden provocation) -/
-theorem wording14 : decide (maxSeverity [r96] ≤ maxSeverity [r84]) = true := by decide
+theorem wording14 : decide (maxSeverity [r109] ≤ maxSeverity [r97]) = true := by decide
 /-- s.117(2) is at least as severe as s.122(2) (grievous hurt, grievous hurt on grave and sudden provocation) -/
-theorem wording15 : decide (maxSeverity [r97] ≤ maxSeverity [r85]) = true := by decide
+theorem wording15 : decide (maxSeverity [r110] ≤ maxSeverity [r98]) = true := by decide
 /-- s.127(2) is at least as severe as s.126(2) (wrongful confinement, wrongful restraint) -/
-theorem wording16 : decide (maxSeverity [r104] ≤ maxSeverity [r105]) = true := by decide
+theorem wording16 : decide (maxSeverity [r117] ≤ maxSeverity [r118]) = true := by decide
 /-- s.127(3) is at least as severe as s.127(2) (confinement for three days, wrongful confinement) -/
-theorem wording17 : decide (maxSeverity [r105] ≤ maxSeverity [r106]) = true := by decide
+theorem wording17 : decide (maxSeverity [r118] ≤ maxSeverity [r119]) = true := by decide
 /-- s.127(4) is at least as severe as s.127(3) (confinement for ten days, for three days) -/
-theorem wording18 : decide (maxSeverity [r106] ≤ maxSeverity [r107]) = true := by decide
+theorem wording18 : decide (maxSeverity [r119] ≤ maxSeverity [r120]) = true := by decide
 /-- s.127(7) is at least as severe as s.127(2) (confinement to extort property, wrongful confinement) -/
-theorem wording19 : decide (maxSeverity [r105] ≤ maxSeverity [r110]) = true := by decide
+theorem wording19 : decide (maxSeverity [r118] ≤ maxSeverity [r123]) = true := by decide
 /-- s.127(8) is at least as severe as s.127(2) (confinement to extort confession, wrongful confinement) -/
-theorem wording20 : decide (maxSeverity [r105] ≤ maxSeverity [r111]) = true := by decide
+theorem wording20 : decide (maxSeverity [r118] ≤ maxSeverity [r124]) = true := by decide
 /-- s.74 is at least as severe as s.131 (assault on a woman to outrage modesty, assault) -/
-theorem wording21 : decide (maxSeverity [r112] ≤ maxSeverity [r29]) = true := by decide
+theorem wording21 : decide (maxSeverity [r125] ≤ maxSeverity [r34]) = true := by decide
 /-- s.76 is at least as severe as s.131 (assault on a woman to disrobe, assault) -/
-theorem wording22 : decide (maxSeverity [r112] ≤ maxSeverity [r32]) = true := by decide
+theorem wording22 : decide (maxSeverity [r125] ≤ maxSeverity [r37]) = true := by decide
 /-- s.140(1) is at least as severe as s.137(2) (kidnapping to murder, kidnapping) -/
-theorem wording23 : decide (maxSeverity [r118] ≤ maxSeverity [r121]) = true := by decide
+theorem wording23 : decide (maxSeverity [r131] ≤ maxSeverity [r134]) = true := by decide
 /-- s.140(2) is at least as severe as s.137(2) (kidnapping for ransom, kidnapping) -/
-theorem wording24 : decide (maxSeverity [r118] ≤ maxSeverity [r122]) = true := by decide
+theorem wording24 : decide (maxSeverity [r131] ≤ maxSeverity [r135]) = true := by decide
 /-- s.140(3) is at least as severe as s.137(2) (kidnapping to confine, kidnapping) -/
-theorem wording25 : decide (maxSeverity [r118] ≤ maxSeverity [r123]) = true := by decide
+theorem wording25 : decide (maxSeverity [r131] ≤ maxSeverity [r136]) = true := by decide
 /-- s.140(4) is at least as severe as s.137(2) (kidnapping to subject to grievous hurt or slavery, kidnapping) -/
-theorem wording26 : decide (maxSeverity [r118] ≤ maxSeverity [r124]) = true := by decide
+theorem wording26 : decide (maxSeverity [r131] ≤ maxSeverity [r137]) = true := by decide
 /-- s.305(e) is at least as severe as s.303(2) (theft in a dwelling house and other places, theft) -/
-theorem wording27 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r327]) = true := by decide
+theorem wording27 : decide (maxSeverity [r351, r352] ≤ maxSeverity [r355]) = true := by decide
 /-- s.306 is at least as severe as s.303(2) (theft by clerk or servant, theft) -/
-theorem wording28 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r328]) = true := by decide
+theorem wording28 : decide (maxSeverity [r351, r352] ≤ maxSeverity [r356]) = true := by decide
 /-- s.307 is at least as severe as s.303(2) (theft after preparation for causing death or hurt, theft) -/
-theorem wording29 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r329]) = true := by decide
+theorem wording29 : decide (maxSeverity [r351, r352] ≤ maxSeverity [r357]) = true := by decide
 /-- s.309(4) is at least as severe as s.303(2) (robbery, theft) -/
-theorem wording30 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r336]) = true := by decide
+theorem wording30 : decide (maxSeverity [r351, r352] ≤ maxSeverity [r364, r365]) = true := by decide
 /-- s.309(4) is at least as severe as s.308(2) (robbery, extortion) -/
-theorem wording31 : decide (maxSeverity [r330] ≤ maxSeverity [r336]) = true := by decide
+theorem wording31 : decide (maxSeverity [r358] ≤ maxSeverity [r364, r365]) = true := by decide
 /-- s.309(4) is at least as severe as s.309(5) (robbery, attempt to commit robbery) -/
-theorem wording32 : decide (maxSeverity [r337] ≤ maxSeverity [r336]) = true := by decide
+theorem wording32 : decide (maxSeverity [r366] ≤ maxSeverity [r364, r365]) = true := by decide
 /-- s.309(6) is at least as severe as s.309(4) (hurt in committing robbery, robbery) -/
-theorem wording33 : decide (maxSeverity [r336] ≤ maxSeverity [r338]) = true := by decide
+theorem wording33 : decide (maxSeverity [r364, r365] ≤ maxSeverity [r367]) = true := by decide
 /-- s.310(2) is at least as severe as s.309(4) (dacoity, robbery) -/
-theorem wording34 : decide (maxSeverity [r336] ≤ maxSeverity [r339]) = true := by decide
+theorem wording34 : decide (maxSeverity [r364, r365] ≤ maxSeverity [r368]) = true := by decide
 /-- s.310(3) is at least as severe as s.310(2) (dacoity with murder, dacoity) -/
-theorem wording35 : decide (maxSeverity [r339] ≤ maxSeverity [r340]) = true := by decide
+theorem wording35 : decide (maxSeverity [r368] ≤ maxSeverity [r369]) = true := by decide
 /-- s.308(5) is at least as severe as s.308(2) (extortion by fear of death or grievous hurt, extortion) -/
-theorem wording36 : decide (maxSeverity [r330] ≤ maxSeverity [r333]) = true := by decide
+theorem wording36 : decide (maxSeverity [r358] ≤ maxSeverity [r361]) = true := by decide
 /-- s.308(7) is at least as severe as s.308(2) (extortion by threat of accusation, extortion) -/
-theorem wording37 : decide (maxSeverity [r330] ≤ maxSeverity [r335]) = true := by decide
+theorem wording37 : decide (maxSeverity [r358] ≤ maxSeverity [r363]) = true := by decide
 /-- s.316(3) is at least as severe as s.316(2) (breach of trust by carrier, criminal breach of trust) -/
-theorem wording38 : decide (maxSeverity [r349] ≤ maxSeverity [r350]) = true := by decide
+theorem wording38 : decide (maxSeverity [r379] ≤ maxSeverity [r380]) = true := by decide
 /-- s.316(4) is at least as severe as s.316(2) (breach of trust by clerk or servant, criminal breach of trust) -/
-theorem wording39 : decide (maxSeverity [r349] ≤ maxSeverity [r351]) = true := by decide
+theorem wording39 : decide (maxSeverity [r379] ≤ maxSeverity [r381]) = true := by decide
 /-- s.316(5) is at least as severe as s.316(2) (breach of trust by public servant or banker, criminal breach of trust) -/
-theorem wording40 : decide (maxSeverity [r349] ≤ maxSeverity [r352]) = true := by decide
+theorem wording40 : decide (maxSeverity [r379] ≤ maxSeverity [r382]) = true := by decide
 /-- s.318(3) is at least as severe as s.318(2) (cheating causing wrongful loss to a protected person, cheating) -/
-theorem wording41 : decide (maxSeverity [r357] ≤ maxSeverity [r358]) = true := by decide
+theorem wording41 : decide (maxSeverity [r387] ≤ maxSeverity [r388]) = true := by decide
 /-- s.318(4) is at least as severe as s.318(2) (cheating and inducing delivery of property, cheating) -/
-theorem wording42 : decide (maxSeverity [r357] ≤ maxSeverity [r359]) = true := by decide
+theorem wording42 : decide (maxSeverity [r387] ≤ maxSeverity [r389]) = true := by decide
 /-- s.319(2) is at least as severe as s.318(2) (cheating by personation, cheating) -/
-theorem wording43 : decide (maxSeverity [r357] ≤ maxSeverity [r360]) = true := by decide
+theorem wording43 : decide (maxSeverity [r387] ≤ maxSeverity [r390]) = true := by decide
 /-- s.324(3) is at least as severe as s.324(2) (mischief causing loss, mischief) -/
-theorem wording44 : decide (maxSeverity [r365] ≤ maxSeverity [r366]) = true := by decide
+theorem wording44 : decide (maxSeverity [r395] ≤ maxSeverity [r396]) = true := by decide
 /-- s.324(4) is at least as severe as s.324(2) (mischief causing loss of twenty thousand rupees or more, mischief) -/
-theorem wording45 : decide (maxSeverity [r365] ≤ maxSeverity [r367]) = true := by decide
+theorem wording45 : decide (maxSeverity [r395] ≤ maxSeverity [r397]) = true := by decide
 /-- s.324(5) is at least as severe as s.324(2) (mischief causing loss of one lakh rupees or more, mischief) -/
-theorem wording46 : decide (maxSeverity [r365] ≤ maxSeverity [r368]) = true := by decide
+theorem wording46 : decide (maxSeverity [r395] ≤ maxSeverity [r398]) = true := by decide
 /-- s.324(6) is at least as severe as s.324(2) (mischief after preparation for causing death or hurt, mischief) -/
-theorem wording47 : decide (maxSeverity [r365] ≤ maxSeverity [r369]) = true := by decide
+theorem wording47 : decide (maxSeverity [r395] ≤ maxSeverity [r399]) = true := by decide
 /-- s.329(4) is at least as severe as s.329(3) (house-trespass, criminal trespass) -/
-theorem wording48 : decide (maxSeverity [r381] ≤ maxSeverity [r382]) = true := by decide
+theorem wording48 : decide (maxSeverity [r411] ≤ maxSeverity [r412]) = true := by decide
 /-- s.331(1) is at least as severe as s.329(4) (lurking house-trespass or house-breaking, house-trespass) -/
-theorem wording49 : decide (maxSeverity [r382] ≤ maxSeverity [r383]) = true := by decide
+theorem wording49 : decide (maxSeverity [r412] ≤ maxSeverity [r413]) = true := by decide
 /-- s.331(2) is at least as severe as s.331(1) (the same after sunset, the same) -/
-theorem wording50 : decide (maxSeverity [r383] ≤ maxSeverity [r384]) = true := by decide
+theorem wording50 : decide (maxSeverity [r413] ≤ maxSeverity [r414]) = true := by decide
 /-- s.331(3) is at least as severe as s.331(1) (the same to commit an offence, the same) -/
-theorem wording51 : decide (maxSeverity [r383] ≤ maxSeverity [r385]) = true := by decide
+theorem wording51 : decide (maxSeverity [r413] ≤ maxSeverity [r415, r416]) = true := by decide
 /-- s.331(4) is at least as severe as s.331(2) (the same after sunset to commit an offence, the same after sunset) -/
-theorem wording52 : decide (maxSeverity [r384] ≤ maxSeverity [r386]) = true := by decide
+theorem wording52 : decide (maxSeverity [r414] ≤ maxSeverity [r417, r418]) = true := by decide
 /-- s.331(5) is at least as severe as s.331(1) (the same after preparation for hurt, the same) -/
-theorem wording53 : decide (maxSeverity [r383] ≤ maxSeverity [r387]) = true := by decide
+theorem wording53 : decide (maxSeverity [r413] ≤ maxSeverity [r419]) = true := by decide
 /-- s.331(6) is at least as severe as s.331(2) (the same after sunset after preparation for hurt, the same after sunset) -/
-theorem wording54 : decide (maxSeverity [r384] ≤ maxSeverity [r388]) = true := by decide
+theorem wording54 : decide (maxSeverity [r414] ≤ maxSeverity [r420]) = true := by decide
 /-- s.331(7) is at least as severe as s.331(1) (the same causing grievous hurt, the same) -/
-theorem wording55 : decide (maxSeverity [r383] ≤ maxSeverity [r389]) = true := by decide
+theorem wording55 : decide (maxSeverity [r413] ≤ maxSeverity [r421]) = true := by decide
 /-- s.331(8) is at least as severe as s.331(2) (the same after sunset causing death or grievous hurt, the same after sunset) -/
-theorem wording56 : decide (maxSeverity [r384] ≤ maxSeverity [r390]) = true := by decide
+theorem wording56 : decide (maxSeverity [r414] ≤ maxSeverity [r422]) = true := by decide
 /-- s.336(3) is at least as severe as s.336(2) (forgery for cheating, forgery) -/
-theorem wording57 : decide (maxSeverity [r397] ≤ maxSeverity [r398]) = true := by decide
+theorem wording57 : decide (maxSeverity [r430] ≤ maxSeverity [r431]) = true := by decide
 /-- s.336(4) is at least as severe as s.336(2) (forgery to harm reputation, forgery) -/
-theorem wording58 : decide (maxSeverity [r397] ≤ maxSeverity [r399]) = true := by decide
+theorem wording58 : decide (maxSeverity [r430] ≤ maxSeverity [r432]) = true := by decide
 /-- s.337 is at least as severe as s.336(2) (forgery of a court or public record, forgery) -/
-theorem wording59 : decide (maxSeverity [r397] ≤ maxSeverity [r400]) = true := by decide
+theorem wording59 : decide (maxSeverity [r430] ≤ maxSeverity [r433]) = true := by decide
 /-- s.338 is at least as severe as s.336(2) (forgery of a valuable security or will, forgery) -/
-theorem wording60 : decide (maxSeverity [r397] ≤ maxSeverity [r401]) = true := by decide
+theorem wording60 : decide (maxSeverity [r430] ≤ maxSeverity [r434]) = true := by decide
 /-- s.351(3) is at least as severe as s.351(2) (criminal intimidation by threat of death or grievous hurt, criminal intimidation) -/
-theorem wording61 : decide (maxSeverity [r420] ≤ maxSeverity [r421]) = true := by decide
+theorem wording61 : decide (maxSeverity [r454] ≤ maxSeverity [r455]) = true := by decide
 set_option maxRecDepth 100000 in
 /-- s.66 takes its punishment from s.64.1. A rule exists there. -/
 theorem ptr1 : (rules.any (fun r => r.section_ == "64" && r.path.take 1 == ["1"])) = true := by decide
